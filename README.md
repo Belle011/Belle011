@@ -72,5 +72,5 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=belle011&theme=tokyonight" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=bwandere&theme=tokyonight" alt="GitHub Streak" />
 </p>
